@@ -1,4 +1,6 @@
 baseURL = "https://trisduc.github.io/fcj-workshop/"
+
+buildFuture = true # Publish scheduled worklog pages, including Week 12.
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
