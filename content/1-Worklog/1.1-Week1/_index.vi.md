@@ -6,12 +6,13 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-Trong Tuần 1 (14/09/2026–18/09/2026), tôi làm quen với chương trình và xây nền tảng cho một tài khoản AWS: onboarding, an toàn chi phí, IAM và mạng VPC.
+Trong Tuần 1 (14/09/2026–19/09/2026), tôi làm quen với chương trình và xây nền tảng cho một tài khoản AWS: onboarding, an toàn chi phí, IAM và mạng VPC. Mỗi ngày học từ Thứ 2 đến Thứ 7.
 
 ### Mục tiêu tuần 1
 
 - Hoàn tất onboarding, làm quen với các thành viên FCAJ và nắm quy định, quy trình làm việc khi thực tập.
 - Xây dựng nền tảng về quản lý tài khoản AWS, an toàn chi phí, IAM và mạng VPC.
+- Thực hành và củng cố kiến thức nền tảng trước khi chuyển sang compute & storage.
 
 ### Nhật ký công việc theo ngày
 
@@ -20,7 +21,9 @@ Trong Tuần 1 (14/09/2026–18/09/2026), tôi làm quen với chương trình v
 | 2 | Tiếp nhận thực tập, làm quen với mọi người và tìm hiểu quy định. | 14/09/2026 | 14/09/2026 | — |
 | 3 | Hoàn thiện môi trường làm việc, tìm hiểu quyền truy cập AWS và lưu ý về chi phí. | 15/09/2026 | 15/09/2026 | — |
 | 4 | Tìm hiểu tài khoản AWS, ngân sách, hỗ trợ và các nhóm dịch vụ chính. | 16/09/2026 | 16/09/2026 | [Creating Your First AWS Account](https://000001.awsstudygroup.com/)<br>[AWS Budgets](https://000007.awsstudygroup.com/)<br>[AWS Support](https://000009.awsstudygroup.com/) |
-| 5 | Tìm hiểu nền tảng IAM và VPC. | 17/09/2026 | 17/09/2026 | [AWS IAM](https://000002.awsstudygroup.com/)<br>[Amazon VPC](https://000003.awsstudygroup.com/) |
+| 5 | Tìm hiểu nền tảng IAM (User, Group, Role, Policy) và nguyên tắc đặc quyền tối thiểu. | 17/09/2026 | 17/09/2026 | [AWS IAM](https://000002.awsstudygroup.com/) |
+| 6 | Tìm hiểu VPC, CIDR, subnet, route table, Internet Gateway và Security Group. | 18/09/2026 | 18/09/2026 | [Amazon VPC](https://000003.awsstudygroup.com/) |
+| 7 | Ôn tập và thực hành kết hợp IAM + VPC; kiểm tra billing & dọn dẹp tài nguyên lab. | 19/09/2026 | 19/09/2026 | — |
 
 ### Kết quả đạt được
 

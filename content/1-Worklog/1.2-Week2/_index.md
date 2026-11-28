@@ -6,41 +6,44 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-During Week 2 (21–25 September 2026), i studied compute, object storage, and managed databases, and compared hosting and scaling options.
+During Week 2 (21–26 September 2026), I explored compute, object storage, managed databases, and compared hosting and scaling options. Study days run Monday to Saturday.
 
 ### Week 2 Objectives
 
-- Understand compute (EC2, IAM roles for EC2), object storage (S3), and managed relational databases (RDS).
-- Compare simplified hosting, container deployment, and automatic scaling.
+- Understand compute (EC2, IAM Role for EC2), object storage (S3), and managed relational databases (RDS).
+- Compare simple hosting services, container deployment, and auto scaling.
+- Practice and consolidate compute & storage knowledge.
 
 ### Daily Worklog
 
 | Day | Work | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |
-| Monday | Study EC2 fundamentals and IAM roles for EC2. | 21 September 2026 | 21 September 2026 | [Amazon EC2](https://000004.awsstudygroup.com/)<br>[IAM Roles for EC2](https://000048.awsstudygroup.com/) |
-| Tuesday | Review cloud development tools, object storage, and managed relational databases. | 22 September 2026 | 22 September 2026 | [AWS Cloud9](https://000049.awsstudygroup.com/)<br>[Amazon S3](https://000057.awsstudygroup.com/)<br>[Amazon RDS](https://000005.awsstudygroup.com/) |
-| Wednesday | Compare simplified hosting, container deployment, and automatic scaling. | 23 September 2026 | 23 September 2026 | [Amazon Lightsail](https://000045.awsstudygroup.com/)<br>[Lightsail Containers](https://000046.awsstudygroup.com/)<br>[EC2 Auto Scaling](https://000006.awsstudygroup.com/) |
+| Monday | Learn EC2 basics (instance, AMI, type, key pair, EBS) and IAM Role for EC2. | 21 September 2026 | 21 September 2026 | [Amazon EC2](https://000004.awsstudygroup.com/)<br>[IAM Roles for EC2](https://000048.awsstudygroup.com/) |
+| Tuesday | Explore Amazon S3 (bucket, object, access control, file/static use cases). | 22 September 2026 | 22 September 2026 | [Amazon S3](https://000057.awsstudygroup.com/) |
+| Wednesday | Learn Amazon RDS (managed relational DB, backup, high availability). | 23 September 2026 | 23 September 2026 | [Amazon RDS](https://000005.awsstudygroup.com/) |
+| Thursday | Compare Lightsail (simple hosting) and Lightsail Containers. | 24 September 2026 | 24 September 2026 | [Amazon Lightsail](https://000045.awsstudygroup.com/)<br>[Lightsail Containers](https://000046.awsstudygroup.com/) |
+| Friday | Study EC2 Auto Scaling and Cloud9 (cloud development environment). | 25 September 2026 | 25 September 2026 | [EC2 Auto Scaling](https://000006.awsstudygroup.com/)<br>[AWS Cloud9](https://000049.awsstudygroup.com/) |
+| Saturday | Review and practice: simple EC2 + S3 + RDS setup, check costs and clean up. | 26 September 2026 | 26 September 2026 | — |
 
 ### Achievements
 
-- Reviewed EC2 instances, AMIs, instance types, key pairs, EBS storage, public IP addressing, and common connection methods.
-- Learned how security groups and subnet routing affect whether an instance can be reached.
-- Understood why an EC2 instance profile/IAM role is preferred for application access to AWS APIs instead of placing long-lived access keys on the server.
-- Noted the importance of selecting appropriately sized resources and terminating unneeded instances to control cost.
-- Reviewed the purpose of a cloud development environment and the role of command-line tools when working with AWS resources.
-- Learned S3 bucket/object concepts and common static-asset or file-storage use cases, including the need to configure access deliberately.
-- Compared a managed relational database in Amazon RDS with operating a database server manually, including the value of managed backups, maintenance, and availability options.
-- Connected the service choices to application needs: files and static objects in S3, relational data in RDS, and application code in a compute environment.
-- Compared Lightsail’s simplified hosting experience with configuring individual AWS infrastructure components directly.
-- Reviewed container-based deployment in Lightsail and the value of packaging an application with its runtime dependencies.
-- Learned the purpose of EC2 Auto Scaling groups: maintain a desired number of instances and adjust capacity according to configured policies or health checks.
-- Summarized the first-week foundation: account and cost awareness, access management, basic networking, compute, and storage.
+- Reviewed EC2 instances, AMIs, instance types, key pairs, EBS, IP addresses, and common connection methods.
+- Understood how security groups and subnet routing affect instance reachability.
+- Learned why instance profiles/IAM Roles are preferred over storing long-term access keys on the server.
+- Remembered to choose right-sized resources and terminate unused instances for cost control.
+- Grasped S3 bucket/object concepts and use cases for files or static assets; access must be intentionally configured.
+- Compared managed Amazon RDS with self-managed database servers, including backup, maintenance, and high-availability options.
+- Linked service choices to application needs: S3 for objects/files, RDS for relational data, compute for application code.
+- Compared Lightsail’s simple deployment model with manually configuring individual AWS infrastructure components.
+- Explored container deployment on Lightsail and the benefits of packaging applications with runtime dependencies.
+- Understood the purpose of EC2 Auto Scaling Groups: maintain desired capacity and adjust based on policies or health checks.
+- Summarized the foundation from the first weeks: account & cost, permissions, networking, compute, and storage.
 
 ### Lessons Learned
 
-- Instance roles are safer than storing credentials on a server.
-- Choose the simplest service that meets the requirement before moving to more flexible ones.
+- Roles attached to instances are safer than storing credentials on the server.
+- Prefer the simplest service that meets the requirements before moving to more flexible options.
 
 ### Next Steps
 
-Move on to monitoring, DNS, NoSQL, and a first look at Lambda in Week 3.
+Move on to monitoring, DNS, NoSQL, and an introduction to Lambda in Week 3.
