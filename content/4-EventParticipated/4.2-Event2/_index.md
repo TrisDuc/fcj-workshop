@@ -1,9 +1,9 @@
 ---
-title: "Event 3 - Cloud Mastery"
+title: "Cloud Mastery"
 date: 2026-10-14
-weight: 3
+weight: 2
 chapter: false
-pre: " <b> 4.3. </b> "
+pre: " <b> 4.2. </b> "
 ---
  
 ### Event Information

@@ -20,10 +20,26 @@ Trong thời gian thực tập, tôi đã tham gia các sự kiện công nghệ
 
 &emsp;**Nội dung và giá trị:** Theo dõi keynote về ứng dụng Cloud và AI, hạ tầng, invisible engineering và kiểm chứng phần mềm có AI hỗ trợ. Bài học trọng tâm là kết hợp tốc độ phát triển với quyền truy cập phù hợp, kiểm thử có bằng chứng và trách nhiệm của con người.
 
-### [Event 2](4.2-event2/)
+### [Event 2: Cloud Mastery](4.2-event2/)
 
-&emsp;(Chưa cập nhật)
+&emsp;**Tên sự kiện:** Cloud Mastery
 
-### [Event 3](4.3-event3/)
+&emsp;**Ngày:** 14/10/2026
 
-&emsp;(Chưa cập nhật)
+&emsp;**Địa điểm:** Tầng 26, Bitexco Financial Tower, TP.HCM
+
+&emsp;**Vai trò:** Người tham dự
+
+&emsp;**Nội dung và giá trị:** Các phiên kỹ thuật về đưa AI Agent lên production với Amazon Bedrock AgentCore, phân quyền tại Gateway, xây dựng context và điều phối có kiểm soát bằng Strands. Bài học trọng tâm là bảo mật ở tầng Gateway và Identity thay vì dựa vào prompt.
+
+### [Event 3: Buildrathon Kickoff × CMC Global](4.3-event3/)
+
+&emsp;**Tên sự kiện:** Buildrathon Kickoff: Code the Future with CMC Global
+
+&emsp;**Ngày:** 26/09/2026
+
+&emsp;**Địa điểm:** Văn phòng AWS, tầng 26 Bitexco Financial Tower, TP.HCM
+
+&emsp;**Vai trò:** Người tham dự
+
+&emsp;**Nội dung và giá trị:** Buổi khởi động đợt Buildrathon cho thực tập sinh, gồm talkshow về cách thiết kế bot và buổi phỏng vấn thử. Bài học trọng tâm là xác định bài toán, người dùng và cách xử lý khi lỗi trước khi chọn mô hình.
