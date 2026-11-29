@@ -32,14 +32,6 @@ During my internship, I attended technology events to learn about cloud, AI and 
 
 &emsp;**Topics and value:** Technical sessions on bringing AI agents into production with Amazon Bedrock AgentCore, gateway-level authorization, context engineering and controlled orchestration with Strands. A key lesson was to enforce security at the gateway and identity layer rather than in prompts.
 
-### [Event 3: Buildrathon Kickoff × CMC Global](4.3-event3/)
+### [Event 3](4.3-event3/)
 
-&emsp;**Event name:** Buildrathon Kickoff: Code the Future with CMC Global
-
-&emsp;**Date:** 26 September 2026
-
-&emsp;**Location:** AWS office, 26th floor, Bitexco Financial Tower, Ho Chi Minh City
-
-&emsp;**Role:** Attendee
-
-&emsp;**Topics and value:** Kickoff of the Buildrathon round for interns, with a talkshow on how to design a bot and a mock interview. A key lesson was to decide the problem, the users and the fallback behavior before choosing a model.
+&emsp;(Not yet updated)

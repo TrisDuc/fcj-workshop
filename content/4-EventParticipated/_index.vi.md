@@ -32,14 +32,6 @@ Trong thời gian thực tập, tôi đã tham gia các sự kiện công nghệ
 
 &emsp;**Nội dung và giá trị:** Các phiên kỹ thuật về đưa AI Agent lên production với Amazon Bedrock AgentCore, phân quyền tại Gateway, xây dựng context và điều phối có kiểm soát bằng Strands. Bài học trọng tâm là bảo mật ở tầng Gateway và Identity thay vì dựa vào prompt.
 
-### [Event 3: Buildrathon Kickoff × CMC Global](4.3-event3/)
+### [Event 3](4.3-event3/)
 
-&emsp;**Tên sự kiện:** Buildrathon Kickoff: Code the Future with CMC Global
-
-&emsp;**Ngày:** 26/09/2026
-
-&emsp;**Địa điểm:** Văn phòng AWS, tầng 26 Bitexco Financial Tower, TP.HCM
-
-&emsp;**Vai trò:** Người tham dự
-
-&emsp;**Nội dung và giá trị:** Buổi khởi động đợt Buildrathon cho thực tập sinh, gồm talkshow về cách thiết kế bot và buổi phỏng vấn thử. Bài học trọng tâm là xác định bài toán, người dùng và cách xử lý khi lỗi trước khi chọn mô hình.
+&emsp;(Chưa cập nhật)
