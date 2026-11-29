@@ -50,13 +50,6 @@ The Techcombank presentation described integrating AI into workflows rather than
 
 Dr. Werner Vogels discussed engineering decisions behind services: understanding data access patterns and balancing performance, isolation and reliability. AWS Nitro System, Lambda and Firecracker illustrated infrastructure layers that end users do not normally see. The discussion of Amazon Time Sync Service and ClockBound extended the topic to time and uncertainty in distributed systems.
 
-#### Validating AI-assisted software
-
-The Katalon session highlighted the gap that can arise when changes are produced faster than they can be tested. Teams need to connect requirements, code changes, test cases, defects and operational data; evidence such as tests, logs and telemetry supports release decisions.
-
-#### Validation debt and engineering accountability
-
-Validation debt is verification work that accumulates when changes are produced faster than they can be assessed. Development speed should be paired with traceable testing, appropriate permissions and clear human responsibility.
 
 ### Lessons Learned
 
@@ -76,11 +69,13 @@ In the FCAJ Hackathon System project, these ideas can inform component permissio
 
 {{< event-photo src="images/events/aws-cloud-day/watch-party-venue.jpg" alt="The AWS Cloud and AI Day watch party venue in Ho Chi Minh City." caption="The AWS Cloud and AI Day watch party venue in Ho Chi Minh City." >}}
 
-{{< event-photo src="images/events/aws-cloud-day/attendee-badge.jpg" alt="AWS Cloud and AI Day attendee badge." caption="AWS Cloud and AI Day attendee badge." >}}
-
 {{< event-photo src="images/events/aws-cloud-day/networking-area.jpg" alt="The refreshment and networking area for attendees." caption="The refreshment and networking area for attendees." >}}
 
 {{< event-photo src="images/events/aws-cloud-day/refreshments.jpg" alt="Refreshments during the event." caption="Refreshments during the event." >}}
+
+{{< event-photo src="images/events/aws-cloud-day/attendee-badge.jpg" alt="AWS Cloud and AI Day attendee badge." caption="AWS Cloud and AI Day attendee badge." >}}
+
+
 
 #### Event Feedback
 

@@ -50,14 +50,6 @@ Phần trình bày của Techcombank đề cập đến việc đưa AI vào cá
 
 Dr. Werner Vogels trình bày những quyết định kỹ thuật nằm phía sau dịch vụ: hiểu mẫu truy cập dữ liệu, cân nhắc hiệu năng, cách ly và độ tin cậy. Các ví dụ về AWS Nitro System, Lambda và Firecracker giúp nhìn rõ hơn những lớp nền tảng thường không hiển thị với người dùng. Nội dung về Amazon Time Sync Service và ClockBound mở rộng chủ đề sang thời gian và sai số trong hệ thống phân tán.
 
-#### Kiểm chứng phần mềm khi dùng AI
-
-Phần chia sẻ của Katalon nhấn mạnh khoảng cách có thể xuất hiện khi tốc độ tạo thay đổi cao hơn khả năng kiểm thử. Để đánh giá kết quả, nhóm phát triển cần liên hệ yêu cầu với thay đổi mã nguồn, ca kiểm thử, lỗi và dữ liệu vận hành; các bằng chứng như test, log và telemetry hỗ trợ quyết định phát hành.
-
-#### Validation debt và trách nhiệm kỹ thuật
-
-Validation debt là phần kiểm chứng tồn đọng khi thay đổi được tạo nhanh hơn khả năng xác minh. Bài học là tốc độ phát triển cần đi cùng kiểm thử có thể truy vết, giới hạn quyền phù hợp và trách nhiệm rõ ràng của con người.
-
 ### Bài học rút ra
 
 - Xác định bài toán, đối tượng sử dụng và kết quả mong muốn trước khi chọn dịch vụ hoặc mô hình AI.
@@ -76,11 +68,13 @@ Trong dự án FCAJ Hackathon System, những nội dung này có thể được
 
 {{< event-photo src="images/events/aws-cloud-day/watch-party-venue.jpg" alt="Không gian watch party AWS Cloud and AI Day tại TP.HCM." caption="Không gian watch party AWS Cloud and AI Day tại TP.HCM." >}}
 
-{{< event-photo src="images/events/aws-cloud-day/attendee-badge.jpg" alt="Thẻ tham dự AWS Cloud and AI Day." caption="Thẻ tham dự AWS Cloud and AI Day." >}}
 
 {{< event-photo src="images/events/aws-cloud-day/networking-area.jpg" alt="Khu vực giao lưu và ăn nhẹ của người tham dự." caption="Khu vực giao lưu và ăn nhẹ của người tham dự." >}}
 
 {{< event-photo src="images/events/aws-cloud-day/refreshments.jpg" alt="Bữa ăn nhẹ trong thời gian tham dự sự kiện." caption="Bữa ăn nhẹ trong thời gian tham dự sự kiện." >}}
+
+{{< event-photo src="images/events/aws-cloud-day/attendee-badge.jpg" alt="Thẻ tham dự AWS Cloud and AI Day." caption="Thẻ tham dự AWS Cloud and AI Day." >}}
+
 
 
 
