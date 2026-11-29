@@ -11,7 +11,7 @@ pre: " <b> 3.2. </b> "
 - **Author:** Ngo Thi Kim Ngan (Facebook display name: Ngô Thị Kim Ngân), a member of our team.
 - **Published:** 25 November 2026, at 9:28 p.m. as shown in the supplied screenshot.
 - **Published in:** AWS Study Group VN on Facebook.
-- **Original post:** TBD — paste the link of the Facebook post here.
+- **Original post:** [Facebook post](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2351133745651584/)
 
 ### Test a Serverless Event-driven Flow Locally at No Cost: LocalStack + Java 21
 

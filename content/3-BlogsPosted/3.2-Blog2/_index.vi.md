@@ -11,7 +11,7 @@ pre: " <b> 3.2. </b> "
 - **Tác giả:** Ngô Thị Kim Ngân (tên hiển thị Facebook: Ngô Thị Kim Ngân), thành viên trong nhóm.
 - **Ngày đăng:** 25/11/2026, lúc 21:28 theo ảnh bài đăng.
 - **Nơi đăng:** AWS Study Group VN trên Facebook.
-- **Bài gốc:** TBD — dán link bài đăng Facebook vào đây.
+- **Bài gốc:** [Bài đăng trên Facebook](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2351133745651584/)
 
 ### Test luồng Serverless & Event-driven không tốn tiền trên local: LocalStack + Java 21
 

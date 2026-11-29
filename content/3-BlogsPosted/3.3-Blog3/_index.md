@@ -11,7 +11,7 @@ pre: " <b> 3.3. </b> "
 - **Author:** Ngo Thi Kim Ngan (Facebook display name: Ngô Thị Kim Ngân), a member of our team.
 - **Published:** 26 November 2026, at 10:44 p.m. as shown in the supplied screenshot.
 - **Published in:** AWS Study Group VN on Facebook.
-- **Original post:** TBD — paste the link of the Facebook post here.
+- **Original post:** [Facebook post](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2345717436193215)
 
 ### Designing a Cost-optimized IoT Data Flow for Small Projects (MQTT → AWS IoT Core → Glue → S3)
 

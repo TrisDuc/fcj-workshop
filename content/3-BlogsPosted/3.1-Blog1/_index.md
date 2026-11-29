@@ -11,8 +11,7 @@ pre: " <b> 3.1. </b> "
 - **Author:** Vo Duc Tri (Facebook display name: Tri Duc Vo).
 - **Published:** 21 November 2026, at 11:21 p.m. as shown in the supplied screenshot.
 - **Published in:** AWS Study Group VN on Facebook.
-- **Original post:** TBD — paste the link of your Facebook post here.
-
+- **Original post:** [Facebook post](https://www.facebook.com/groups/awsstudygroupfcj/posts/2349976352433990/)
 ### Lambda + EventBridge: How I Use Event-driven Architecture to Update Data Every Day
 
 **Scenario:** Every morning the author opened four or five tabs to check fuel prices, gold prices, esports scores, and the weather. The goal was a single page that updates itself, built with AWS Lambda and Amazon EventBridge so that each part reacts only to its own event.

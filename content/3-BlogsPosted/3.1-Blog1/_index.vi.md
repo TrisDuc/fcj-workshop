@@ -11,7 +11,7 @@ pre: " <b> 3.1. </b> "
 - **Tác giả:** Võ Đức Trí (tên hiển thị Facebook: Trí Đức Võ).
 - **Ngày đăng:** 21/11/2026, lúc 23:21 theo ảnh bài đăng.
 - **Nơi đăng:** AWS Study Group VN trên Facebook.
-- **Bài gốc:** TBD — dán link bài đăng Facebook của bạn vào đây.
+- **Bài gốc:** [Bài đăng trên Facebook](https://www.facebook.com/groups/awsstudygroupfcj/posts/2349976352433990/)
 
 ### Lambda + EventBridge: Cách mình dùng Event-driven Architecture để tự cập nhật data hằng ngày
 

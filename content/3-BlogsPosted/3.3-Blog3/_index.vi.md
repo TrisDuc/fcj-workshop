@@ -11,7 +11,7 @@ pre: " <b> 3.3. </b> "
 - **Tác giả:** Ngô Thị Kim Ngân (tên hiển thị Facebook: Ngô Thị Kim Ngân), thành viên trong nhóm.
 - **Ngày đăng:** 26/11/2026, lúc 22:44 theo ảnh bài đăng.
 - **Nơi đăng:** AWS Study Group VN trên Facebook.
-- **Bài gốc:** TBD — dán link bài đăng Facebook vào đây.
+- **Bài gốc:** [Bài đăng trên Facebook](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2345717436193215)
 
 ### Thiết kế luồng dữ liệu IoT tối ưu chi phí cho đồ án quy mô nhỏ (MQTT → AWS IoT Core → Glue → S3)
 
