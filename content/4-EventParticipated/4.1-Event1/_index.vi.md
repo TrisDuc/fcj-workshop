@@ -82,23 +82,7 @@ Trong dự án FCAJ Hackathon System, những nội dung này có thể được
 
 {{< event-photo src="images/events/aws-cloud-day/refreshments.jpg" alt="Bữa ăn nhẹ trong thời gian tham dự sự kiện." caption="Bữa ăn nhẹ trong thời gian tham dự sự kiện." >}}
 
-#### Nội dung các phiên chia sẻ
 
-{{< event-photo src="images/events/aws-cloud-day/speaker-introduction.jpg" alt="Màn hình giới thiệu diễn giả Eric Yeo." caption="Màn hình giới thiệu diễn giả Eric Yeo." >}}
-
-{{< event-photo src="images/events/aws-cloud-day/keynote-session.jpg" alt="Một phần trình bày keynote được phát tại watch party." caption="Một phần trình bày keynote được phát tại watch party." >}}
-
-{{< event-photo src="images/events/aws-cloud-day/classic-virtualization.jpg" alt="Slide minh họa mô hình ảo hóa truyền thống." caption="Slide minh họa mô hình ảo hóa truyền thống." >}}
-
-{{< event-photo src="images/events/aws-cloud-day/technical-talk.jpg" alt="Nội dung chia sẻ kỹ thuật được phát trên màn hình sự kiện." caption="Nội dung chia sẻ kỹ thuật được phát trên màn hình sự kiện." >}}
-
-{{< event-photo src="images/events/aws-cloud-day/security-agent-session.jpg" alt="Slide giới thiệu phiên AWS Security Agent: Proactive AppSec from Design to Deployment." caption="Slide giới thiệu phiên AWS Security Agent: Proactive AppSec from Design to Deployment." >}}
-
-{{< event-photo src="images/events/aws-cloud-day/security-testing-gap.jpg" alt="Slide về khoảng cách giữa tốc độ phát triển và kiểm thử bảo mật." caption="Slide về khoảng cách giữa tốc độ phát triển và kiểm thử bảo mật." >}}
-
-{{< event-photo src="images/events/aws-cloud-day/proactive-security.jpg" alt="Slide về bảo mật chủ động trong vòng đời phát triển phần mềm." caption="Slide về bảo mật chủ động trong vòng đời phát triển phần mềm." >}}
-
-{{< event-photo src="images/events/aws-cloud-day/guardrails-observability.jpg" alt="Slide đề cập enterprise guardrails và khả năng quan sát." caption="Slide đề cập enterprise guardrails và khả năng quan sát." >}}
 
 #### Phản hồi sự kiện
 
