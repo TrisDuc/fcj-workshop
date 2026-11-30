@@ -18,11 +18,11 @@ During Week 2 (21–26 September 2026), I explored compute, object storage, mana
 
 | Day | Work | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |
-| Monday | Learn EC2 basics (instance, AMI, type, key pair, EBS) and IAM Role for EC2. | 21 September 2026 | 21 September 2026 | [Amazon EC2](https://000004.awsstudygroup.com/)<br>[IAM Roles for EC2](https://000048.awsstudygroup.com/) |
-| Tuesday | Explore Amazon S3 (bucket, object, access control, file/static use cases). | 22 September 2026 | 22 September 2026 | [Amazon S3](https://000057.awsstudygroup.com/) |
-| Wednesday | Learn Amazon RDS (managed relational DB, backup, high availability). | 23 September 2026 | 23 September 2026 | [Amazon RDS](https://000005.awsstudygroup.com/) |
-| Thursday | Compare Lightsail (simple hosting) and Lightsail Containers. | 24 September 2026 | 24 September 2026 | [Amazon Lightsail](https://000045.awsstudygroup.com/)<br>[Lightsail Containers](https://000046.awsstudygroup.com/) |
-| Friday | Study EC2 Auto Scaling and Cloud9 (cloud development environment). | 25 September 2026 | 25 September 2026 | [EC2 Auto Scaling](https://000006.awsstudygroup.com/)<br>[AWS Cloud9](https://000049.awsstudygroup.com/) |
+| Monday | Learn EC2 basics (instance, AMI, type, key pair, EBS) and IAM Role for EC2. | 21 September 2026 | 21 September 2026 | [Amazon EC2](https://000004.awsfcaj.com/)<br>[IAM Roles for EC2](https://000048.awsfcaj.com/) |
+| Tuesday | Explore Amazon S3 (bucket, object, access control, file/static use cases). | 22 September 2026 | 22 September 2026 | [Amazon S3](https://000057.awsfcaj.com/) |
+| Wednesday | Learn Amazon RDS (managed relational DB, backup, high availability). | 23 September 2026 | 23 September 2026 | [Amazon RDS](https://000005.awsfcaj.com/) |
+| Thursday | Compare Lightsail (simple hosting) and Lightsail Containers. | 24 September 2026 | 24 September 2026 | [Amazon Lightsail](https://000045.awsfcaj.com/)<br>[Lightsail Containers](https://000046.awsfcaj.com/) |
+| Friday | Study EC2 Auto Scaling and Cloud9 (cloud development environment). | 25 September 2026 | 25 September 2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/)<br>[AWS Cloud9](https://000049.awsfcaj.com/) |
 | Saturday | Review and practice: simple EC2 + S3 + RDS setup, check costs and clean up. | 26 September 2026 | 26 September 2026 | — |
 
 ### Achievements

@@ -18,11 +18,11 @@ During Week 5 (12–17 October 2026), I studied cost management, security (WAF, 
 
 | Day | Work | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |
-| Monday | Review billing permissions, service quotas, and cost & usage reporting. | 12 October 2026 | 12 October 2026 | [Billing Console Delegation](https://000075.awsstudygroup.com/)<br>[Service Quotas](https://000063.awsstudygroup.com/)<br>[Cost and Usage Management](https://000064.awsstudygroup.com/) |
-| Tuesday | Study EBS Data Lifecycle Manager, backup anomaly detection, and AWS Toolkit for VS Code. | 13 October 2026 | 13 October 2026 | [EBS Data Lifecycle Manager](https://000088.awsstudygroup.com/)<br>[EBS Backup Anomaly Detection](https://000089.awsstudygroup.com/)<br>[AWS Toolkit for VS Code](https://000087.awsstudygroup.com/) |
-| Wednesday | Explore S3 VPC Endpoints, AWS WAF, and AWS Secrets Manager. | 14 October 2026 | 14 October 2026 | [S3 VPC Endpoints](https://000111.awsstudygroup.com/)<br>[AWS WAF](https://000026.awsstudygroup.com/)<br>[AWS Secrets Manager](https://000096.awsstudygroup.com/) |
-| Thursday | Learn Amazon Cognito and S3 security best practices. | 15 October 2026 | 15 October 2026 | [Amazon Cognito](https://000141.awsstudygroup.com/)<br>[S3 Security Best Practices](https://000069.awsstudygroup.com/) |
-| Friday | Study AWS Backup, VPC Peering, and SQS/SNS messaging. | 16 October 2026 | 16 October 2026 | [AWS Backup](https://000013.awsstudygroup.com/)<br>[VPC Peering](https://000019.awsstudygroup.com/)<br>[SQS and SNS](https://000077.awsstudygroup.com/) |
+| Monday | Review billing permissions, service quotas, and cost & usage reporting. | 12 October 2026 | 12 October 2026 | [Billing Console Delegation](https://000075.awsfcaj.com/)<br>[Service Quotas](https://000063.awsfcaj.com/)<br>[Cost and Usage Management](https://000064.awsfcaj.com/) |
+| Tuesday | Study EBS Data Lifecycle Manager, backup anomaly detection, and AWS Toolkit for VS Code. | 13 October 2026 | 13 October 2026 | [EBS Data Lifecycle Manager](https://000088.awsfcaj.com/)<br>[EBS Backup Anomaly Detection](https://000089.awsfcaj.com/)<br>[AWS Toolkit for VS Code](https://000087.awsfcaj.com/) |
+| Wednesday | Explore S3 VPC Endpoints, AWS WAF, and AWS Secrets Manager. | 14 October 2026 | 14 October 2026 | [S3 VPC Endpoints](https://000111.awsfcaj.com/)<br>[AWS WAF](https://000026.awsfcaj.com/)<br>[AWS Secrets Manager](https://000096.awsfcaj.com/) |
+| Thursday | Learn Amazon Cognito and S3 security best practices. | 15 October 2026 | 15 October 2026 | [Amazon Cognito](https://000141.awsfcaj.com/)<br>[S3 Security Best Practices](https://000069.awsfcaj.com/) |
+| Friday | Study AWS Backup, VPC Peering, and SQS/SNS messaging. | 16 October 2026 | 16 October 2026 | [AWS Backup](https://000013.awsfcaj.com/)<br>[VPC Peering](https://000019.awsfcaj.com/)<br>[SQS and SNS](https://000077.awsfcaj.com/) |
 | Saturday | Review and practice: configure a budget + simple WAF rule + SQS queue, then clean up. | 17 October 2026 | 17 October 2026 | — |
 
 ### Achievements

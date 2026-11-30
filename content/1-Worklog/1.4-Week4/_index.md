@@ -18,11 +18,11 @@ During Week 4 (5–10 October 2026), I studied resource tagging, Systems Manager
 
 | Day | Work | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |
-| Monday | Manage resource tags, Resource Groups, and tag-based permissions. | 5 October 2026 | 5 October 2026 | [Tags and Resource Groups](https://000027.awsstudygroup.com/)<br>[IAM and Resource Tags](https://000028.awsstudygroup.com/) |
-| Tuesday | Explore AWS Systems Manager (Run Command, Patch Manager) and Session Manager. | 6 October 2026 | 6 October 2026 | [AWS Systems Manager](https://000031.awsstudygroup.com/)<br>[Session Manager](https://000058.awsstudygroup.com/) |
-| Wednesday | Study AWS CloudFormation (template, stack, drift). | 7 October 2026 | 7 October 2026 | [AWS CloudFormation](https://000037.awsstudygroup.com/) |
-| Thursday | Explore AWS CDK (define infrastructure as code) and compare with CloudFormation. | 8 October 2026 | 8 October 2026 | [AWS CDK Advanced](https://000076.awsstudygroup.com/) |
-| Friday | Optimize EC2 configuration, VPC Flow Logs, and IaC workshop. | 9 October 2026 | 9 October 2026 | [EC2 Resource Optimization](https://000032.awsstudygroup.com/)<br>[VPC Flow Logs](https://000074.awsstudygroup.com/)<br>[Infrastructure as Code Workshop Series](https://000102.awsstudygroup.com/) |
+| Monday | Manage resource tags, Resource Groups, and tag-based permissions. | 5 October 2026 | 5 October 2026 | [Tags and Resource Groups](https://000027.awsfcaj.com/)<br>[IAM and Resource Tags](https://000028.awsfcaj.com/) |
+| Tuesday | Explore AWS Systems Manager (Run Command, Patch Manager) and Session Manager. | 6 October 2026 | 6 October 2026 | [AWS Systems Manager](https://000031.awsfcaj.com/)<br>[Session Manager](https://000058.awsfcaj.com/) |
+| Wednesday | Study AWS CloudFormation (template, stack, drift). | 7 October 2026 | 7 October 2026 | [AWS CloudFormation](https://000037.awsfcaj.com/) |
+| Thursday | Explore AWS CDK (define infrastructure as code) and compare with CloudFormation. | 8 October 2026 | 8 October 2026 | [AWS CDK Advanced](https://000076.awsfcaj.com/) |
+| Friday | Optimize EC2 configuration, VPC Flow Logs, and IaC workshop. | 9 October 2026 | 9 October 2026 | [EC2 Resource Optimization](https://000032.awsfcaj.com/)<br>[VPC Flow Logs](https://000074.awsfcaj.com/)<br>[Infrastructure as Code Workshop Series](https://000102.awsfcaj.com/) |
 | Saturday | Review and practice: write a simple CloudFormation/CDK template, deploy & clean up. | 10 October 2026 | 10 October 2026 | — |
 
 ### Achievements

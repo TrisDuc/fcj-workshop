@@ -18,11 +18,11 @@ Trong Tuần 6 (19/10/2026–24/10/2026), tôi hoàn thiện bức tranh với D
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Tìm hiểu Docker, Amazon ECS và triển khai hạ tầng ECS bằng CDK. | 19/10/2026 | 19/10/2026 | [Docker](https://000015.awsstudygroup.com/)<br>[Amazon ECS](https://000016.awsstudygroup.com/)<br>[ECS with CDK](https://000118.awsstudygroup.com/) |
-| 3 | Tìm hiểu ECS/Fargate, CI/CD cho ECS và Savings Plans / Reserved Instances. | 20/10/2026 | 20/10/2026 | [ECS and AWS Fargate](https://000067.awsstudygroup.com/)<br>[CI/CD for ECS Applications](https://000152.awsstudygroup.com/)<br>[Savings Plans and Reserved Instances](https://000042.awsstudygroup.com/) |
-| 4 | Tìm hiểu CodePipeline, Cost Visualization, Glue & Athena. | 21/10/2026 | 21/10/2026 | [CodePipeline CI/CD](https://000017.awsstudygroup.com/)<br>[Cost Visualization and Analytics](https://000034.awsstudygroup.com/)<br>[AWS Glue and Amazon Athena](https://000040.awsstudygroup.com/) |
-| 5 | Xây dựng nền tảng CRUD serverless với Lambda + DynamoDB, API Gateway và AWS SAM. | 22/10/2026 | 22/10/2026 | [Serverless CRUD with Lambda and DynamoDB](https://000133.awsstudygroup.com/)<br>[API Gateway Integration](https://000135.awsstudygroup.com/)<br>[AWS SAM Deployment](https://000136.awsstudygroup.com/) |
-| 6 | Tìm hiểu X-Ray/tracing, CloudFront nâng cao, tìm kiếm và Amazon EKS. | 23/10/2026 | 23/10/2026 | [X-Ray and CloudWatch tracing](https://000140.awsstudygroup.com/)<br>[CloudFront content delivery](https://000137.awsstudygroup.com/)<br>[Amazon EKS](https://000126.awsstudygroup.com/) |
+| 2 | Tìm hiểu Docker, Amazon ECS và triển khai hạ tầng ECS bằng CDK. | 19/10/2026 | 19/10/2026 | [Docker](https://000015.awsfcaj.com/)<br>[Amazon ECS](https://000016.awsfcaj.com/)<br>[ECS with CDK](https://000118.awsfcaj.com/) |
+| 3 | Tìm hiểu ECS/Fargate, CI/CD cho ECS và Savings Plans / Reserved Instances. | 20/10/2026 | 20/10/2026 | [ECS and AWS Fargate](https://000067.awsfcaj.com/)<br>[CI/CD for ECS Applications](https://000152.awsfcaj.com/)<br>[Savings Plans and Reserved Instances](https://000042.awsfcaj.com/) |
+| 4 | Tìm hiểu CodePipeline, Cost Visualization, Glue & Athena. | 21/10/2026 | 21/10/2026 | [CodePipeline CI/CD](https://000017.awsfcaj.com/)<br>[Cost Visualization and Analytics](https://000034.awsfcaj.com/)<br>[AWS Glue and Amazon Athena](https://000040.awsfcaj.com/) |
+| 5 | Xây dựng nền tảng CRUD serverless với Lambda + DynamoDB, API Gateway và AWS SAM. | 22/10/2026 | 22/10/2026 | [Serverless CRUD with Lambda and DynamoDB](https://000133.awsfcaj.com/)<br>[API Gateway Integration](https://000135.awsfcaj.com/)<br>[AWS SAM Deployment](https://000136.awsfcaj.com/) |
+| 6 | Tìm hiểu X-Ray/tracing, CloudFront nâng cao, tìm kiếm và Amazon EKS. | 23/10/2026 | 23/10/2026 | [X-Ray and CloudWatch tracing](https://000140.awsfcaj.com/)<br>[CloudFront content delivery](https://000137.awsfcaj.com/)<br>[Amazon EKS](https://000126.awsfcaj.com/) |
 | 7 | Tổng kết 6 tuần học, rà soát kiến trúc, dọn dẹp tài nguyên và chuẩn bị vào giai đoạn dự án. | 24/10/2026 | 24/10/2026 | — |
 
 ### Kết quả đạt được

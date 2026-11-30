@@ -18,11 +18,11 @@ Trong Tuần 4 (05/10/2026–10/10/2026), tôi học quản lý tag, Systems Man
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Quản lý tag tài nguyên, Resource Groups và phân quyền theo tag. | 05/10/2026 | 05/10/2026 | [Tags and Resource Groups](https://000027.awsstudygroup.com/)<br>[IAM and Resource Tags](https://000028.awsstudygroup.com/) |
-| 3 | Tìm hiểu AWS Systems Manager (Run Command, Patch Manager) và Session Manager. | 06/10/2026 | 06/10/2026 | [AWS Systems Manager](https://000031.awsstudygroup.com/)<br>[Session Manager](https://000058.awsstudygroup.com/) |
-| 4 | Tìm hiểu AWS CloudFormation (template, stack, drift). | 07/10/2026 | 07/10/2026 | [AWS CloudFormation](https://000037.awsstudygroup.com/) |
-| 5 | Tìm hiểu AWS CDK (định nghĩa hạ tầng bằng code) và so sánh với CloudFormation. | 08/10/2026 | 08/10/2026 | [AWS CDK Advanced](https://000076.awsstudygroup.com/) |
-| 6 | Tối ưu cấu hình EC2, VPC Flow Logs và workshop IaC. | 09/10/2026 | 09/10/2026 | [EC2 Resource Optimization](https://000032.awsstudygroup.com/)<br>[VPC Flow Logs](https://000074.awsstudygroup.com/)<br>[Infrastructure as Code Workshop Series](https://000102.awsstudygroup.com/) |
+| 2 | Quản lý tag tài nguyên, Resource Groups và phân quyền theo tag. | 05/10/2026 | 05/10/2026 | [Tags and Resource Groups](https://000027.awsfcaj.com/)<br>[IAM and Resource Tags](https://000028.awsfcaj.com/) |
+| 3 | Tìm hiểu AWS Systems Manager (Run Command, Patch Manager) và Session Manager. | 06/10/2026 | 06/10/2026 | [AWS Systems Manager](https://000031.awsfcaj.com/)<br>[Session Manager](https://000058.awsfcaj.com/) |
+| 4 | Tìm hiểu AWS CloudFormation (template, stack, drift). | 07/10/2026 | 07/10/2026 | [AWS CloudFormation](https://000037.awsfcaj.com/) |
+| 5 | Tìm hiểu AWS CDK (định nghĩa hạ tầng bằng code) và so sánh với CloudFormation. | 08/10/2026 | 08/10/2026 | [AWS CDK Advanced](https://000076.awsfcaj.com/) |
+| 6 | Tối ưu cấu hình EC2, VPC Flow Logs và workshop IaC. | 09/10/2026 | 09/10/2026 | [EC2 Resource Optimization](https://000032.awsfcaj.com/)<br>[VPC Flow Logs](https://000074.awsfcaj.com/)<br>[Infrastructure as Code Workshop Series](https://000102.awsfcaj.com/) |
 | 7 | Ôn tập và thực hành: viết template CloudFormation/CDK đơn giản, deploy & dọn dẹp. | 10/10/2026 | 10/10/2026 | — |
 
 ### Kết quả đạt được

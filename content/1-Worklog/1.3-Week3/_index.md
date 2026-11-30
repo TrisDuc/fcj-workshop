@@ -18,11 +18,11 @@ During Week 3 (28 September–3 October 2026), I studied monitoring, DNS, CLI op
 
 | Day | Work | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |
-| Monday | Study CloudWatch (Metrics, Logs, Alarms, Dashboard), Route 53, and AWS CLI. | 28 September 2026 | 28 September 2026 | [Amazon CloudWatch](https://000008.awsstudygroup.com/)<br>[Amazon Route 53](https://000010.awsstudygroup.com/)<br>[AWS CLI](https://000011.awsstudygroup.com/) |
-| Tuesday | Learn Amazon DynamoDB (table, key design, capacity, secondary index). | 29 September 2026 | 29 September 2026 | [Amazon DynamoDB](https://000060.awsstudygroup.com/) |
-| Wednesday | Explore ElastiCache and CloudFront (distribution, origin, cache behavior). | 30 September 2026 | 30 September 2026 | [Amazon ElastiCache](https://000061.awsstudygroup.com/)<br>[Amazon CloudFront](https://000094.awsstudygroup.com/) |
-| Thursday | Study networking on AWS and CloudFront + Lambda@Edge. | 1 October 2026 | 1 October 2026 | [Networking on AWS Workshop](https://000092.awsstudygroup.com/)<br>[CloudFront and Lambda@Edge](https://000130.awsstudygroup.com/) |
-| Friday | Get started with AWS Lambda (event-driven, configuration, permissions, logs) and advanced CloudWatch. | 2 October 2026 | 2 October 2026 | [AWS Lambda](https://000022.awsstudygroup.com/)<br>[CloudWatch and Grafana](https://000029.awsstudygroup.com/)<br>[CloudWatch Advanced Workshop](https://000036.awsstudygroup.com/) |
+| Monday | Study CloudWatch (Metrics, Logs, Alarms, Dashboard), Route 53, and AWS CLI. | 28 September 2026 | 28 September 2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/)<br>[Amazon Route 53](https://000010.awsfcaj.com/)<br>[AWS CLI](https://000011.awsfcaj.com/) |
+| Tuesday | Learn Amazon DynamoDB (table, key design, capacity, secondary index). | 29 September 2026 | 29 September 2026 | [Amazon DynamoDB](https://000060.awsfcaj.com/) |
+| Wednesday | Explore ElastiCache and CloudFront (distribution, origin, cache behavior). | 30 September 2026 | 30 September 2026 | [Amazon ElastiCache](https://000061.awsfcaj.com/)<br>[Amazon CloudFront](https://000094.awsfcaj.com/) |
+| Thursday | Study networking on AWS and CloudFront + Lambda@Edge. | 1 October 2026 | 1 October 2026 | [Networking on AWS Workshop](https://000092.awsfcaj.com/)<br>[CloudFront and Lambda@Edge](https://000130.awsfcaj.com/) |
+| Friday | Get started with AWS Lambda (event-driven, configuration, permissions, logs) and advanced CloudWatch. | 2 October 2026 | 2 October 2026 | [AWS Lambda](https://000022.awsfcaj.com/)<br>[CloudWatch and Grafana](https://000029.awsfcaj.com/)<br>[CloudWatch Advanced Workshop](https://000036.awsfcaj.com/) |
 | Saturday | Review and practice: simple Lambda + DynamoDB + CloudWatch alarm. | 3 October 2026 | 3 October 2026 | — |
 
 ### Achievements

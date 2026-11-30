@@ -18,11 +18,11 @@ Trong Tuần 3 (28/09/2026–03/10/2026), tôi học giám sát, DNS, thao tác 
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Tìm hiểu CloudWatch (Metrics, Logs, Alarms, Dashboard), Route 53 và AWS CLI. | 28/09/2026 | 28/09/2026 | [Amazon CloudWatch](https://000008.awsstudygroup.com/)<br>[Amazon Route 53](https://000010.awsstudygroup.com/)<br>[AWS CLI](https://000011.awsstudygroup.com/) |
-| 3 | Tìm hiểu Amazon DynamoDB (table, key design, capacity, secondary index). | 29/09/2026 | 29/09/2026 | [Amazon DynamoDB](https://000060.awsstudygroup.com/) |
-| 4 | Tìm hiểu ElastiCache và CloudFront (distribution, origin, cache behavior). | 30/09/2026 | 30/09/2026 | [Amazon ElastiCache](https://000061.awsstudygroup.com/)<br>[Amazon CloudFront](https://000094.awsstudygroup.com/) |
-| 5 | Tìm hiểu networking trên AWS và CloudFront + Lambda@Edge. | 01/10/2026 | 01/10/2026 | [Networking on AWS Workshop](https://000092.awsstudygroup.com/)<br>[CloudFront and Lambda@Edge](https://000130.awsstudygroup.com/) |
-| 6 | Làm quen AWS Lambda (event-driven, cấu hình, quyền, log) và CloudWatch nâng cao. | 02/10/2026 | 02/10/2026 | [AWS Lambda](https://000022.awsstudygroup.com/)<br>[CloudWatch and Grafana](https://000029.awsstudygroup.com/)<br>[CloudWatch Advanced Workshop](https://000036.awsstudygroup.com/) |
+| 2 | Tìm hiểu CloudWatch (Metrics, Logs, Alarms, Dashboard), Route 53 và AWS CLI. | 28/09/2026 | 28/09/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/)<br>[Amazon Route 53](https://000010.awsfcaj.com/)<br>[AWS CLI](https://000011.awsfcaj.com/) |
+| 3 | Tìm hiểu Amazon DynamoDB (table, key design, capacity, secondary index). | 29/09/2026 | 29/09/2026 | [Amazon DynamoDB](https://000060.awsfcaj.com/) |
+| 4 | Tìm hiểu ElastiCache và CloudFront (distribution, origin, cache behavior). | 30/09/2026 | 30/09/2026 | [Amazon ElastiCache](https://000061.awsfcaj.com/)<br>[Amazon CloudFront](https://000094.awsfcaj.com/) |
+| 5 | Tìm hiểu networking trên AWS và CloudFront + Lambda@Edge. | 01/10/2026 | 01/10/2026 | [Networking on AWS Workshop](https://000092.awsfcaj.com/)<br>[CloudFront and Lambda@Edge](https://000130.awsfcaj.com/) |
+| 6 | Làm quen AWS Lambda (event-driven, cấu hình, quyền, log) và CloudWatch nâng cao. | 02/10/2026 | 02/10/2026 | [AWS Lambda](https://000022.awsfcaj.com/)<br>[CloudWatch and Grafana](https://000029.awsfcaj.com/)<br>[CloudWatch Advanced Workshop](https://000036.awsfcaj.com/) |
 | 7 | Ôn tập và thực hành: tạo Lambda đơn giản + DynamoDB + CloudWatch alarm. | 03/10/2026 | 03/10/2026 | — |
 
 ### Kết quả đạt được

@@ -18,11 +18,11 @@ During Week 6 (19–24 October 2026), I completed the picture with Docker/ECS, C
 
 | Day | Work | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |
-| Monday | Study Docker, Amazon ECS, and ECS infrastructure with CDK. | 19 October 2026 | 19 October 2026 | [Docker](https://000015.awsstudygroup.com/)<br>[Amazon ECS](https://000016.awsstudygroup.com/)<br>[ECS with CDK](https://000118.awsstudygroup.com/) |
-| Tuesday | Explore ECS/Fargate, CI/CD for ECS, and Savings Plans / Reserved Instances. | 20 October 2026 | 20 October 2026 | [ECS and AWS Fargate](https://000067.awsstudygroup.com/)<br>[CI/CD for ECS Applications](https://000152.awsstudygroup.com/)<br>[Savings Plans and Reserved Instances](https://000042.awsstudygroup.com/) |
-| Wednesday | Study CodePipeline, Cost Visualization, Glue & Athena. | 21 October 2026 | 21 October 2026 | [CodePipeline CI/CD](https://000017.awsstudygroup.com/)<br>[Cost Visualization and Analytics](https://000034.awsstudygroup.com/)<br>[AWS Glue and Amazon Athena](https://000040.awsstudygroup.com/) |
-| Thursday | Build a serverless CRUD foundation with Lambda + DynamoDB, API Gateway, and AWS SAM. | 22 October 2026 | 22 October 2026 | [Serverless CRUD with Lambda and DynamoDB](https://000133.awsstudygroup.com/)<br>[API Gateway Integration](https://000135.awsstudygroup.com/)<br>[AWS SAM Deployment](https://000136.awsstudygroup.com/) |
-| Friday | Explore X-Ray/tracing, advanced CloudFront, search, and Amazon EKS. | 23 October 2026 | 23 October 2026 | [X-Ray and CloudWatch tracing](https://000140.awsstudygroup.com/)<br>[CloudFront content delivery](https://000137.awsstudygroup.com/)<br>[Amazon EKS](https://000126.awsstudygroup.com/) |
+| Monday | Study Docker, Amazon ECS, and ECS infrastructure with CDK. | 19 October 2026 | 19 October 2026 | [Docker](https://000015.awsfcaj.com/)<br>[Amazon ECS](https://000016.awsfcaj.com/)<br>[ECS with CDK](https://000118.awsfcaj.com/) |
+| Tuesday | Explore ECS/Fargate, CI/CD for ECS, and Savings Plans / Reserved Instances. | 20 October 2026 | 20 October 2026 | [ECS and AWS Fargate](https://000067.awsfcaj.com/)<br>[CI/CD for ECS Applications](https://000152.awsfcaj.com/)<br>[Savings Plans and Reserved Instances](https://000042.awsfcaj.com/) |
+| Wednesday | Study CodePipeline, Cost Visualization, Glue & Athena. | 21 October 2026 | 21 October 2026 | [CodePipeline CI/CD](https://000017.awsfcaj.com/)<br>[Cost Visualization and Analytics](https://000034.awsfcaj.com/)<br>[AWS Glue and Amazon Athena](https://000040.awsfcaj.com/) |
+| Thursday | Build a serverless CRUD foundation with Lambda + DynamoDB, API Gateway, and AWS SAM. | 22 October 2026 | 22 October 2026 | [Serverless CRUD with Lambda and DynamoDB](https://000133.awsfcaj.com/)<br>[API Gateway Integration](https://000135.awsfcaj.com/)<br>[AWS SAM Deployment](https://000136.awsfcaj.com/) |
+| Friday | Explore X-Ray/tracing, advanced CloudFront, search, and Amazon EKS. | 23 October 2026 | 23 October 2026 | [X-Ray and CloudWatch tracing](https://000140.awsfcaj.com/)<br>[CloudFront content delivery](https://000137.awsfcaj.com/)<br>[Amazon EKS](https://000126.awsfcaj.com/) |
 | Saturday | Consolidate the 6-week learning path, review architecture, clean up resources, and prepare for the project phase. | 24 October 2026 | 24 October 2026 | — |
 
 ### Achievements

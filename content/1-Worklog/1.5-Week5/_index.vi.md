@@ -18,11 +18,11 @@ Trong Tuần 5 (12/10/2026–17/10/2026), tôi học quản lý chi phí, bảo 
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Ôn tập phân quyền billing, service quota và báo cáo chi phí sử dụng. | 12/10/2026 | 12/10/2026 | [Billing Console Delegation](https://000075.awsstudygroup.com/)<br>[Service Quotas](https://000063.awsstudygroup.com/)<br>[Cost and Usage Management](https://000064.awsstudygroup.com/) |
-| 3 | Tìm hiểu EBS Data Lifecycle Manager, phát hiện bất thường backup và AWS Toolkit for VS Code. | 13/10/2026 | 13/10/2026 | [EBS Data Lifecycle Manager](https://000088.awsstudygroup.com/)<br>[EBS Backup Anomaly Detection](https://000089.awsstudygroup.com/)<br>[AWS Toolkit for VS Code](https://000087.awsstudygroup.com/) |
-| 4 | Tìm hiểu S3 VPC Endpoints, AWS WAF và AWS Secrets Manager. | 14/10/2026 | 14/10/2026 | [S3 VPC Endpoints](https://000111.awsstudygroup.com/)<br>[AWS WAF](https://000026.awsstudygroup.com/)<br>[AWS Secrets Manager](https://000096.awsstudygroup.com/) |
-| 5 | Tìm hiểu Amazon Cognito và best practice bảo mật S3. | 15/10/2026 | 15/10/2026 | [Amazon Cognito](https://000141.awsstudygroup.com/)<br>[S3 Security Best Practices](https://000069.awsstudygroup.com/) |
-| 6 | Tìm hiểu AWS Backup, VPC Peering và messaging SQS/SNS. | 16/10/2026 | 16/10/2026 | [AWS Backup](https://000013.awsstudygroup.com/)<br>[VPC Peering](https://000019.awsstudygroup.com/)<br>[SQS and SNS](https://000077.awsstudygroup.com/) |
+| 2 | Ôn tập phân quyền billing, service quota và báo cáo chi phí sử dụng. | 12/10/2026 | 12/10/2026 | [Billing Console Delegation](https://000075.awsfcaj.com/)<br>[Service Quotas](https://000063.awsfcaj.com/)<br>[Cost and Usage Management](https://000064.awsfcaj.com/) |
+| 3 | Tìm hiểu EBS Data Lifecycle Manager, phát hiện bất thường backup và AWS Toolkit for VS Code. | 13/10/2026 | 13/10/2026 | [EBS Data Lifecycle Manager](https://000088.awsfcaj.com/)<br>[EBS Backup Anomaly Detection](https://000089.awsfcaj.com/)<br>[AWS Toolkit for VS Code](https://000087.awsfcaj.com/) |
+| 4 | Tìm hiểu S3 VPC Endpoints, AWS WAF và AWS Secrets Manager. | 14/10/2026 | 14/10/2026 | [S3 VPC Endpoints](https://000111.awsfcaj.com/)<br>[AWS WAF](https://000026.awsfcaj.com/)<br>[AWS Secrets Manager](https://000096.awsfcaj.com/) |
+| 5 | Tìm hiểu Amazon Cognito và best practice bảo mật S3. | 15/10/2026 | 15/10/2026 | [Amazon Cognito](https://000141.awsfcaj.com/)<br>[S3 Security Best Practices](https://000069.awsfcaj.com/) |
+| 6 | Tìm hiểu AWS Backup, VPC Peering và messaging SQS/SNS. | 16/10/2026 | 16/10/2026 | [AWS Backup](https://000013.awsfcaj.com/)<br>[VPC Peering](https://000019.awsfcaj.com/)<br>[SQS and SNS](https://000077.awsfcaj.com/) |
 | 7 | Ôn tập và thực hành: cấu hình budget + WAF rule đơn giản + SQS queue, dọn dẹp. | 17/10/2026 | 17/10/2026 | — |
 
 ### Kết quả đạt được

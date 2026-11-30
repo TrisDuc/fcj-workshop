@@ -19,7 +19,7 @@ During Week 12 (30 November–5 December 2026), I hardened the AskFirst system, 
 | Day | Work | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |
 | Monday | Review IAM: dedicated roles for webhook/worker/ai with least privilege; token and secret in SSM SecureString. | 30 November 2026 | 30 November 2026 | BE-03, ARCH §7 |
-| Tuesday | Observability and cost: CloudWatch logs/metrics/alarms (DLQ, Lambda errors), SNS email, CloudTrail, AWS Budgets. | 1 December 2026 | 1 December 2026 | [Amazon CloudWatch](https://000008.awsstudygroup.com/)<br>[AWS Budgets](https://000007.awsstudygroup.com/) |
+| Tuesday | Observability and cost: CloudWatch logs/metrics/alarms (DLQ, Lambda errors), SNS email, CloudTrail, AWS Budgets. | 1 December 2026 | 1 December 2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/)<br>[AWS Budgets](https://000007.awsfcaj.com/) |
 | Wednesday | End-to-end tests: scam text, screenshot, link, unsupported media, duplicate update, job landing in DLQ. | 2 December 2026 | 2 December 2026 | Test plan / Telegram scenarios |
 | Thursday | Guardian-flow tests: alert, “I have contacted” button, 15-minute reminder; measure latency and cold start. | 3 December 2026 | 3 December 2026 | BE-29, ADR-008 |
 | Friday | Clean up unused lab resources; update proposal, workshop, CHANGELOG and README docs. | 4 December 2026 | 4 December 2026 | — |

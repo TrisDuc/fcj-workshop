@@ -19,7 +19,7 @@ Trong Tuần 12 (30/11/2026–05/12/2026), tôi củng cố hệ thống AskFirs
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Rà soát IAM: role riêng cho webhook/worker/ai, quyền tối thiểu; token và secret trên SSM SecureString. | 30/11/2026 | 30/11/2026 | BE-03, ARCH §7 |
-| 3 | Quan sát và chi phí: CloudWatch logs/metric/alarm (DLQ, lỗi Lambda), SNS email, CloudTrail, AWS Budgets. | 01/12/2026 | 01/12/2026 | [Amazon CloudWatch](https://000008.awsstudygroup.com/)<br>[AWS Budgets](https://000007.awsstudygroup.com/) |
+| 3 | Quan sát và chi phí: CloudWatch logs/metric/alarm (DLQ, lỗi Lambda), SNS email, CloudTrail, AWS Budgets. | 01/12/2026 | 01/12/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/)<br>[AWS Budgets](https://000007.awsfcaj.com/) |
 | 4 | Kiểm thử end-to-end: tin text lừa đảo, ảnh chụp màn hình, link, media không hỗ trợ, update trùng, job rơi DLQ. | 02/12/2026 | 02/12/2026 | Test plan / kịch bản Telegram |
 | 5 | Kiểm thử luồng người thân: cảnh báo, nút "Tôi đã liên hệ", nhắc 15 phút; đo độ trễ và cold start. | 03/12/2026 | 03/12/2026 | BE-29, ADR-008 |
 | 6 | Dọn dẹp tài nguyên lab không còn dùng; cập nhật proposal, workshop, CHANGELOG và tài liệu README. | 04/12/2026 | 04/12/2026 | — |

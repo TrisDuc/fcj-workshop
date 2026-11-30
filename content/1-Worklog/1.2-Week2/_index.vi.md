@@ -18,11 +18,11 @@ Trong Tuần 2 (21/09/2026–26/09/2026), tôi tìm hiểu compute, object stora
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Tìm hiểu EC2 cơ bản (instance, AMI, type, key pair, EBS) và IAM Role cho EC2. | 21/09/2026 | 21/09/2026 | [Amazon EC2](https://000004.awsstudygroup.com/)<br>[IAM Roles for EC2](https://000048.awsstudygroup.com/) |
-| 3 | Tìm hiểu Amazon S3 (bucket, object, quyền truy cập, use case lưu file/tĩnh). | 22/09/2026 | 22/09/2026 | [Amazon S3](https://000057.awsstudygroup.com/) |
-| 4 | Tìm hiểu Amazon RDS (managed relational DB, backup, high availability). | 23/09/2026 | 23/09/2026 | [Amazon RDS](https://000005.awsstudygroup.com/) |
-| 5 | So sánh Lightsail (hosting đơn giản) và Lightsail Containers. | 24/09/2026 | 24/09/2026 | [Amazon Lightsail](https://000045.awsstudygroup.com/)<br>[Lightsail Containers](https://000046.awsstudygroup.com/) |
-| 6 | Tìm hiểu EC2 Auto Scaling và Cloud9 (môi trường phát triển cloud). | 25/09/2026 | 25/09/2026 | [EC2 Auto Scaling](https://000006.awsstudygroup.com/)<br>[AWS Cloud9](https://000049.awsstudygroup.com/) |
+| 2 | Tìm hiểu EC2 cơ bản (instance, AMI, type, key pair, EBS) và IAM Role cho EC2. | 21/09/2026 | 21/09/2026 | [Amazon EC2](https://000004.awsfcaj.com/)<br>[IAM Roles for EC2](https://000048.awsfcaj.com/) |
+| 3 | Tìm hiểu Amazon S3 (bucket, object, quyền truy cập, use case lưu file/tĩnh). | 22/09/2026 | 22/09/2026 | [Amazon S3](https://000057.awsfcaj.com/) |
+| 4 | Tìm hiểu Amazon RDS (managed relational DB, backup, high availability). | 23/09/2026 | 23/09/2026 | [Amazon RDS](https://000005.awsfcaj.com/) |
+| 5 | So sánh Lightsail (hosting đơn giản) và Lightsail Containers. | 24/09/2026 | 24/09/2026 | [Amazon Lightsail](https://000045.awsfcaj.com/)<br>[Lightsail Containers](https://000046.awsfcaj.com/) |
+| 6 | Tìm hiểu EC2 Auto Scaling và Cloud9 (môi trường phát triển cloud). | 25/09/2026 | 25/09/2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/)<br>[AWS Cloud9](https://000049.awsfcaj.com/) |
 | 7 | Ôn tập và thực hành: tạo EC2 + S3 + RDS đơn giản, kiểm tra chi phí và dọn dẹp. | 26/09/2026 | 26/09/2026 | — |
 
 ### Kết quả đạt được
