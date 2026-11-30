@@ -11,7 +11,7 @@ During the First Cloud AI Journey internship I was a backend member (BE) of the 
 | No. | Criterion | Good | Fair | Average | Comment / evidence |
 |---|---|---|---|---|---|
 | 1 | Professional knowledge | ✅ | | | Worked hands-on with Java 21 Lambdas (webhook handler and worker), SQS with a dead-letter queue, DynamoDB single-table design, AWS SAM, and a Docker + LocalStack environment for local runs. |
-| 2 | Self-learning | | ✅ | | Learned the AWS services during the eight learning weeks and applied them to the project; some topics, such as idempotent handlers and SQS retries, took extra time to absorb. |
+| 2 | Self-learning | | ✅ | | Learned the AWS services during the six learning weeks and applied them to the project; some topics, such as idempotent handlers and SQS retries, took extra time to absorb. |
 | 3 | Proactiveness | ✅ | | | Took on issues BE-22 (#43) and BE-34 (#72), then FR6 (#24) and FR9 (#27), and kept a handoff note for the worker so the work could be continued and reviewed. |
 | 4 | Discipline | | | ✅ | Work followed the issue priorities, but the worklog was not always kept daily, and I need to plan around dependencies earlier (BE-29 needs BE-28 and INT-01 first). |
 | 5 | Communication | | ✅ | | Worked mainly through GitHub issues and the shared BE ↔ AI contract; the Java side follows the contract and leaves the AI code and the contracts folder unchanged. I could report blockers to the team earlier. |

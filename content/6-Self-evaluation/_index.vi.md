@@ -11,7 +11,7 @@ Trong thời gian thực tập tại chương trình First Cloud AI Journey, tô
 | STT | Tiêu chí | Tốt | Khá | Trung bình | Nhận xét / dẫn chứng |
 |---|---|---|---|---|---|
 | 1 | Kiến thức chuyên môn | ✅ | | | Làm thực tế với Lambda Java 21 (webhook handler và worker), SQS kèm dead-letter queue, thiết kế DynamoDB single-table, AWS SAM và môi trường Docker + LocalStack để chạy local. |
-| 2 | Tự học | | ✅ | | Học các dịch vụ AWS trong tám tuần học và áp dụng vào dự án; một số phần như handler idempotent và retry của SQS cần thêm thời gian để nắm chắc. |
+| 2 | Tự học | | ✅ | | Học các dịch vụ AWS trong sáu tuần học và áp dụng vào dự án; một số phần như handler idempotent và retry của SQS cần thêm thời gian để nắm chắc. |
 | 3 | Chủ động | ✅ | | | Nhận các issue BE-22 (#43) và BE-34 (#72), sau đó FR6 (#24) và FR9 (#27), và giữ ghi chú handoff cho worker để công việc có thể được tiếp tục và review. |
 | 4 | Kỷ luật | | | ✅ | Công việc bám theo độ ưu tiên của issue, nhưng worklog chưa ghi đều từng ngày và tôi cần lên kế hoạch theo phụ thuộc sớm hơn (BE-29 cần BE-28 và INT-01 trước). |
 | 5 | Giao tiếp | | ✅ | | Làm việc chủ yếu qua issue GitHub và contract BE ↔ AI dùng chung; phía Java khớp theo contract và không sửa code AI hay thư mục contracts. Còn có thể báo vướng mắc cho nhóm sớm hơn. |
