@@ -11,7 +11,7 @@ pre: " <b> 4.2. </b> "
 | Item | Details |
 | --- | --- |
 | **Event** | Cloud Mastery |
-| **Date** | Wednesday, 14 October 2026 |
+| **Date** | Wednesday, 14 November 2026 |
 | **Program time** | 9:00 a.m.–5:00 p.m. (UTC+7) |
 | **Location** | 26th floor, Bitexco Financial Tower, Ho Chi Minh City |
 | **Role** | Attendee |

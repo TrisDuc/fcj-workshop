@@ -11,7 +11,7 @@ pre: " <b> 4.2. </b> "
 | Nội dung | Chi tiết |
 | --- | --- |
 | **Sự kiện** | Cloud Mastery |
-| **Ngày** | Thứ Tư, 14/10/2026 |
+| **Ngày** | Thứ Tư, 14/11/2026 |
 | **Thời gian chương trình** | 09:00–17:00 (UTC+7) |
 | **Địa điểm** | Tầng 26, Bitexco Financial Tower, TP.HCM |
 | **Vai trò** | Người tham dự |
